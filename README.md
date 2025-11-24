@@ -1,0 +1,1 @@
+# EmlakKonut-SmartContract
